@@ -1,0 +1,8 @@
+{
+  "name": "com.w140.deeplink.upm.payload",
+  "version": "1.0.0",
+  "displayName": "W140 Deep Link UPM Payload",
+  "description": "PoC: installed into the victim's open project through unityhub://editor/package-manager/install/<git url> delivered from a web link.",
+  "unity": "2020.3",
+  "author": { "name": "w140 lab" }
+}

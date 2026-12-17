@@ -1,0 +1,14 @@
+{
+    "name": "com.w140.deeplink.upm.payload.Editor",
+    "rootNamespace": "W140.Deeplink.Payload",
+    "references": [],
+    "includePlatforms": ["Editor"],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
